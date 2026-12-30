@@ -1,4 +1,4 @@
-# Chato Taller — registro de trabajos
+# Beijing — registro de trabajos
 
 Aplicación web en español para asignar trabajos a técnicos y registrar su finalización con nombre, celular, ubicación y fotos de la actividad.
 
